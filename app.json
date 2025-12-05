@@ -9,7 +9,8 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.tugas1pbp"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +20,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.tugas1pbp"
     },
     "web": {
       "output": "static",
@@ -40,6 +42,17 @@
         }
       ]
     ],
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyC-MOWfn-6s2fPCP22QTDIOcgkfgavy9fI",
+        "authDomain": "tugas1pbp.firebaseapp.com",
+        "projectId": "tugas1pbp",
+        "storageBucket": "tugas1pbp.firebasestorage.app",
+        "messagingSenderId": "724135102646",
+        "appId": "1:724135102646:web:e9074544797e80c37f3e17",
+        "measurementId": "G-0H3Y9TSCRZ"
+      }
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
